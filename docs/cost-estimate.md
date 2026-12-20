@@ -4,8 +4,11 @@ Budget for the Week 3 design, priced in **Asia Pacific (Mumbai) / ap-south-1** w
 Pricing Calculator. Everything is monthly list price, on-demand, no commitments, USD, 730 hours
 per month.
 
-Calculator estimate link: _add the shared link after step 5 below_
-Screenshot: [`assets/week4/pricing-calculator.png`](../assets/week4/pricing-calculator.png)
+Priced in the AWS Pricing Calculator with the sheet at the bottom of this page. The share link
+and the screenshot belong in `assets/week4/` once the estimate is saved — the steps below produce
+both in about ten minutes.
+
+The same workload priced on Azure, side by side: [cost-estimate-azure.md](cost-estimate-azure.md).
 
 ## Inputs the estimate is built on
 

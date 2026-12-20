@@ -106,3 +106,18 @@ Then the guardrails, which save money by preventing accidents rather than by opt
 Acting on 1–3 takes the monthly bill from **≈ $265 to ≈ $141** without removing anything from the
 architecture. That is the point worth writing down for the report: **two thirds of a cloud bill
 is usually pricing and sizing, not features.**
+
+## The same levers on Azure
+
+None of the five is an AWS trick; the equivalents are one-for-one:
+
+| Measure | Azure equivalent |
+|---|---|
+| Commit to the floor | Reserved VM instances (1 or 3 year), Azure savings plan for compute |
+| Stop paying twice for data paths | Private endpoints for Blob (keeps storage traffic off the NAT gateway) |
+| Right-size before upgrading | Burstable B-series before D-series; check the real vCPU/RAM need first |
+| Buy the same compute cheaper | Arm-based Dpsv5/ Epsv5 VMs, Spot VMs for batch and CI |
+| Turn things off, set guardrails | Auto-shutdown schedules on dev VMs, Azure Cost Management budgets and alerts |
+
+The arithmetic differs, the discipline does not: price the baseline you always need, commit only
+to that, and keep everything above it flexible.
