@@ -45,9 +45,20 @@ Full detail: [docs/architecture.md](docs/architecture.md).
 README.md                     this file
 docs/architecture.md          tiers, configuration values, request lifecycle, failure analysis
 docs/decisions.md             design decisions with the alternatives that were rejected
-docs/operations.md            build order, security groups, alarms, cost estimate, teardown
+docs/operations.md            build order, security groups, alarms, restore drill, teardown
+docs/cost-estimate.md         week 4: the monthly bill, line by line, and how it was priced
+docs/cost-optimisation.md     week 4: five ways to cut that bill, with the saving for each
+docs/cloud-for-a-small-business.md   week 4: a one-page note for the owner, benefits and risks
 assets/diagram/               the diagram in four formats (see assets/diagram/README.md)
+assets/week4/                 pricing calculator screenshot
 ```
+
+## Weekly plan
+
+| Week | Task | Where it lives |
+|---|---|---|
+| 3 | Design the AWS architecture for the storefront | `README.md`, `docs/architecture.md`, `docs/decisions.md`, `docs/operations.md`, `assets/diagram/` |
+| 4 | Estimate the cost and plan the budget | `docs/cost-estimate.md`, `docs/cost-optimisation.md`, `docs/cloud-for-a-small-business.md` |
 
 ## Diagram files
 
