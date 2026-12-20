@@ -28,7 +28,7 @@ they replace the catalogue figures I had first assumed:
 - `B2s` (2 vCPU, 4 GiB): **3 VMs × 730 h = $98.11/month** as priced by the calculator.
 - `D2ds v4` (2 vCPU, 8 GiB): **$0.205/hour** → $149.65/month for the database instance.
 
-![Azure Pricing Calculator, Virtual Machines configured for Central India](../../assets/week4/azure-calculator-vms.png)
+![Azure Pricing Calculator, Virtual Machines configured for Central India](../assets/week4/azure-calculator-vms.png)
 
 ## The estimate
 
