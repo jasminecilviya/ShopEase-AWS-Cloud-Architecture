@@ -14,7 +14,7 @@ The same workload priced on Azure, side by side: [cost-estimate-azure.md](cost-e
 
 | Assumption | Value | Where it comes from |
 |---|---|---|
-| Region | ap-south-1 (Mumbai) | latency to Indian shoppers, week 3 design |
+| Region | **ap-south-1 (Mumbai)** — India | latency to Indian shoppers; ap-south-2 (Hyderabad) is the second Indian region and prices within a few percent of Mumbai |
 | Hours per month | 730 | 24 × 30.4 |
 | Web instances | 3 × t3.small (2 vCPU, 2 GiB) | Auto Scaling group minimum |
 | Instance storage | 20 GiB gp3 each | launch template |
