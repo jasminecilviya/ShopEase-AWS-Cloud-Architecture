@@ -1,36 +1,17 @@
 # ShopEase — AWS Cloud Architecture
 
-Proposed cloud architecture for ShopEase, a small e-commerce storefront, prepared across the
-Week 3 and Week 4 submissions of a cloud computing internship: architecture in Week 3, costing in Week 4.
+Proposed cloud architecture for ShopEase, a small e-commerce storefront, prepared for the
+Week 3 submission of a cloud computing internship.
 
 View the diagram: **https://tinyurl.com/shopease-aws**
 (draw.io viewer, no account, read-only)
 
+Week 4 prices this design in a separate repository:
+**[ShopEase-Week4-Cost-Estimation](https://github.com/jasminecilviya/ShopEase-Week4-Cost-Estimation)** —
+$263.72/month on AWS (Mumbai), $534.03 on Azure (Central India), and five measures that take it to
+$146.06.
+
 ![ShopEase AWS architecture](assets/diagram/shopease-aws-architecture.png)
-
-## Week 4 — what it costs
-
-| Estimate | Monthly | 12 months |
-|---|---|---|
-| **AWS**, Asia Pacific (Mumbai), ap-south-1 | **$263.72** | $3,164.64 |
-| **Azure**, Central India | **$534.03** | $6,408.36 |
-| **AWS after the three largest savings** | **$146.06** | $1,752.72 |
-
-List prices, on-demand, no commitments, 730 hours a month, priced 20 December 2026 in the AWS and
-Azure Pricing Calculators. The saved AWS estimate is read-only:
-<https://calculator.aws/#/estimate?id=bba45fbf4c2698ea89fc6391e77386fdfb179efc>
-
-- **The submission write-up:** [`Week4_Cost_Estimation.docx`](Week4_Cost_Estimation.docx) — the AWS estimate, five cost measures, the owner's benefits-and-risks note, the Azure comparison and all twelve calculator screenshots.
-- **AWS, line by line:** [docs/cost-estimate.md](docs/cost-estimate.md)
-- **The same shop on Azure:** [docs/cost-estimate-azure.md](docs/cost-estimate-azure.md)
-- **Five ways to cut the bill:** [docs/cost-optimisation.md](docs/cost-optimisation.md) — $263.72 down to $146.06, with the arithmetic
-- **One page for the shop owner:** [docs/cloud-for-a-small-business.md](docs/cloud-for-a-small-business.md)
-
-![AWS estimate summary: 263.72 USD per month](assets/week4/aws-01-estimate-summary.png)
-
-Where the money goes: two NAT gateways and internet egress are 35% of the bill, the database 28%,
-the three web servers 19% and the load balancer 18% — so the cheapest wins are in the egress path
-and the database, not in squeezing the web tier.
 
 ## Scope
 
@@ -67,16 +48,10 @@ Full detail: [docs/architecture.md](docs/architecture.md).
 
 ```
 README.md                     this file
-Week4_Cost_Estimation.docx   week 4 submission: cost estimate, savings, risks, Azure comparison
 docs/architecture.md          tiers, configuration values, request lifecycle, failure analysis
 docs/decisions.md             design decisions with the alternatives that were rejected
 docs/operations.md            build order, security groups, alarms, restore drill, teardown
-docs/cost-estimate.md         week 4: the monthly bill, line by line, and how it was priced
-docs/cost-estimate-azure.md   week 4: the same shop priced on Azure, side by side with AWS
-docs/cost-optimisation.md     week 4: five ways to cut that bill, with the saving for each
-docs/cloud-for-a-small-business.md   week 4: a one-page note for the owner, benefits and risks
 assets/diagram/               the diagram in four formats (see assets/diagram/README.md)
-assets/week4/                 pricing-calculator screenshots (6 AWS, 6 Azure)
 ```
 
 ## Weekly plan
@@ -84,7 +59,7 @@ assets/week4/                 pricing-calculator screenshots (6 AWS, 6 Azure)
 | Week | Task | Where it lives |
 |---|---|---|
 | 3 | Design the AWS architecture for the storefront | `README.md`, `docs/architecture.md`, `docs/decisions.md`, `docs/operations.md`, `assets/diagram/` |
-| 4 | Estimate the cost and plan the budget | `Week4_Cost_Estimation.docx`, `docs/cost-estimate.md`, `docs/cost-estimate-azure.md`, `docs/cost-optimisation.md`, `docs/cloud-for-a-small-business.md`, `assets/week4/` |
+| 4 | Estimate the cost and plan the budget | separate repository: [ShopEase-Week4-Cost-Estimation](https://github.com/jasminecilviya/ShopEase-Week4-Cost-Estimation) |
 
 ## Diagram files
 
