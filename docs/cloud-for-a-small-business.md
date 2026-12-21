@@ -41,9 +41,9 @@ site can be switched off at 8 pm and on at 9 am.
 
 For a shop this size — three web servers, a load balancer, one database, about 20 GB of product
 images, nightly backups, and roughly 50 GB of images served to customers each month — the estimate
-lands around **$265 a month, about ₹23,000**, in the Mumbai region. Two thirds of that is the
+lands around **$264 a month, about ₹23,000**, in the Mumbai region. Two thirds of that is the
 database and the network plumbing, not the web servers. There is a second page with five concrete
-ways to bring it to about **$141 a month** without removing anything from the design, mainly by
+ways to bring it to about **$146 a month** without removing anything from the design, mainly by
 committing to the baseline we need every hour and shrinking the database to its real size.
 
 That number is an estimate from the AWS pricing calculator, not a quote: prices move with the
@@ -73,6 +73,6 @@ a day is worth more than a promise of never having to.
 
 ## What I would ask you to approve
 
-The architecture as drawn, the roughly $265 monthly budget with a $300 alert, and the first three
-cost measures on the following page, which bring it to about $141. Everything else can wait until
+The architecture as drawn, the roughly $264 monthly budget with a $300 alert, and the first three
+cost measures on the following page, which bring it to about $146. Everything else can wait until
 the traffic numbers tell us they are needed.
